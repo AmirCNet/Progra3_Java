@@ -7,12 +7,10 @@ public class Trompeta extends Instrumento {
         this.material = material;
     }
 
-    @Override
     public void tocar() {
-        System.out.println("Soplando");
+        System.out.println("Soplo");
     }
 
-    @Override
     public void mostrarInfo() {
         super.mostrarInfo();
         System.out.println("Material: " + material);

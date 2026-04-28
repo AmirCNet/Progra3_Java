@@ -7,12 +7,10 @@ public class Guitarra extends Instrumento {
         this.tipo = tipo;
     }
 
-    @Override
     public void tocar() {
         System.out.println("Rasgueo y punteo");
     }
 
-    @Override
     public void mostrarInfo() {
         super.mostrarInfo();
         System.out.println("Tipo: " + tipo);

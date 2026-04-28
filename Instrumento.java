@@ -1,4 +1,4 @@
-public abstract class Instrumento {
+public class Instrumento {
 
     private String nombre;
     private String marca;
@@ -12,15 +12,18 @@ public abstract class Instrumento {
         this.precio = precio;
     }
 
-    public abstract void tocar();
-
-    public void mostrarInfo() {
-        System.out.println("Instrumento: " + nombre);
-        System.out.println("Marca: " + marca);
-        System.out.println("Año de fabricacion: " + añoFabricacion);
-        System.out.println("Precio: $" + precio);
+    public void tocar() {
+        System.out.println("Tocando el instrumento: " + nombre);
     }
 
+    public void mostrarInfo() {
+        System.out.println("Instrumento: " + this.nombre);
+        System.out.println("Marca: " + this.marca);
+        System.out.println("Año de fabricacion: " + this.añoFabricacion);
+        System.out.println("Precio: $" + this.precio);
+    }
+
+    // Getters
     public String getNombre() {
         return nombre;
     }
@@ -37,6 +40,7 @@ public abstract class Instrumento {
         return precio;
     }
 
+    // Setters
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
@@ -50,6 +54,10 @@ public abstract class Instrumento {
     }
 
     public void setPrecio(double precio) {
-        this.precio = precio;
+        if (precio >= 0) {
+            this.precio = precio;
+        } else {
+            System.out.println("Error: el precio no puede ser negativo.");
+        }
     }
 }
