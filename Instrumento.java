@@ -1,4 +1,4 @@
-public class Instrumento {
+public class Instrumento implements Tocable {
 
     private String nombre;
     private String marca;
